@@ -1,0 +1,6 @@
+*.app/
+.DS_Store
+*.mp4
+*.MTS
+*.mts
+*.m2ts
